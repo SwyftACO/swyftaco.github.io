@@ -104,6 +104,22 @@
     "featured": false
   },
   {
+    "id": "c:22d116537a70",
+    "date": "2026-11-16",
+    "platform": "winner",
+    "label": "2025-26 Topps x Bob Ross: Joy of Basketball \u2014 Happy Little Box (EQL) \u00b7 Topps \u00b7 +$206/unit \u00b7 9:00 AM PT",
+    "link": "https://www.topps.com",
+    "featured": false
+  },
+  {
+    "id": "c:7c4ee7d17d0b",
+    "date": "2026-11-19",
+    "platform": "winner",
+    "label": "Travis Scott x Rockstar Games x Nike Air Force 1 Low GTA 6 Pack \u00b7 Nike / SNKRS \u00b7 +$209/unit \u00b7 7:00 AM PT",
+    "link": "https://www.snkrempire.com/travis-scott-gta-6-air-force-1-official-images/",
+    "featured": false
+  },
+  {
     "id": "c:005544e7a766",
     "date": "2026-11-20",
     "platform": "op",
@@ -120,11 +136,35 @@
     "featured": false
   },
   {
+    "id": "c:647677a239af",
+    "date": "2026-11-20",
+    "platform": "winner",
+    "label": "One Piece Gift Collection -ONE PIECE Heroines- [GC-2026] \u00b7 Bandai / Local Game Stores \u00b7 +$46/unit \u00b7 9:00 AM PT",
+    "link": "https://www.bountytcg.app/en/blog/one-piece-tcg-gift-ideas-2026",
+    "featured": false
+  },
+  {
+    "id": "c:c226514ec08b",
+    "date": "2026-11-23",
+    "platform": "winner",
+    "label": "Travis Scott x Rockstar Games x Nike Air Force 1 Low GTA 6 Pack \u2014 Cactus Jack website \u00b7 Travis Scott / Cactus Jack \u00b7 +$127/unit \u00b7 9:00 AM PT",
+    "link": "https://snkrempire.com/gta-6-travis-scott-nike/",
+    "featured": false
+  },
+  {
     "id": "c:ba8cb16bf3f6",
     "date": "2026-11-25",
     "platform": "manual",
     "label": "Greninja EX Box and Sylveon EX Box (possible release)",
     "link": "https://discord.com/channels/1514470241017663529/1536781748304748684/1574980586072838236",
+    "featured": false
+  },
+  {
+    "id": "c:9b19e9ce1776",
+    "date": "2026-11-25",
+    "platform": "winner",
+    "label": "Xbox Series X25 Limited Edition Console (1TB) \u00b7 Best Buy US \u00b7 +$398/unit \u00b7 10:00 AM PT",
+    "link": "https://www.bestbuy.com",
     "featured": false
   },
   {
@@ -136,11 +176,27 @@
     "featured": false
   },
   {
+    "id": "c:1ca39f665f28",
+    "date": "2026-11-27",
+    "platform": "winner",
+    "label": "NeeDoh Sensory Sampler (Walmart Exclusive, Black Friday) \u00b7 Walmart US \u00b7 +$77/unit \u00b7 6:00 AM PT",
+    "link": "https://hip2save.com",
+    "featured": false
+  },
+  {
     "id": "c:98f2ac914d54",
     "date": "2026-11-30",
     "platform": "manual",
     "label": "Pok\u00e9mon Center UPC restock (day)",
     "link": "https://discord.com/channels/1514470241017663529/1536781748304748684/1577027087745687685",
+    "featured": false
+  },
+  {
+    "id": "c:9339e61bfc49",
+    "date": "2026-11-30",
+    "platform": "winner",
+    "label": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box (Amazon Invite) \u00b7 Amazon US \u00b7 +$26/unit \u00b7 9:00 AM PT",
+    "link": "https://cardwire.com/article/amazon-pokemon-cards",
     "featured": false
   },
   {
@@ -160,11 +216,35 @@
     "featured": false
   },
   {
+    "id": "c:9b5770710b9e",
+    "date": "2026-12-04",
+    "platform": "winner",
+    "label": "Pok\u00e9mon TCG: 30th Celebration Binder Collection \u00b7 Pok\u00e9mon Center US \u00b7 +$22/unit \u00b7 8:00 AM PT",
+    "link": "https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-binder-collection/6685568",
+    "featured": false
+  },
+  {
     "id": "c:1e0b0342bb94",
     "date": "2026-12-09",
     "platform": "manual",
     "label": "PKC US/UK/Germany restock (30th Celebration items and bundles)",
     "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1580028200266760348",
+    "featured": false
+  },
+  {
+    "id": "c:6bff82cabe25",
+    "date": "2026-12-10",
+    "platform": "winner",
+    "label": "Pok\u00e9mon TCG: Mega Evolution\u2014Ascended Heroes Elite Trainer Box (Target Drawing) \u00b7 Target \u00b7 +$33/unit \u00b7 8:00 AM PT",
+    "link": "https://www.target.com/p/typa/-/A-95082118",
+    "featured": false
+  },
+  {
+    "id": "c:b8bbd670ab82",
+    "date": "2026-12-11",
+    "platform": "winner",
+    "label": "Cactus Plant Flea Market x Nike Air Flea 1 Black/Sail \u00b7 Nike / SNKRS \u00b7 +$118/unit \u00b7 7:00 AM PT",
+    "link": "https://www.si.com/fannation/sneakers/news/nike-air-flea-1-cactus-plant-flea-market-drops-friday",
     "featured": false
   },
   {
