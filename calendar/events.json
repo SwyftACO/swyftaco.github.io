@@ -360,6 +360,14 @@
     "featured": false
   },
   {
+    "id": "c:f274e06b05c3",
+    "date": "2027-01-15",
+    "platform": "manual",
+    "label": "Pok\u00e9mon TCG Valentine's Box Target release",
+    "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1588224299389558844",
+    "featured": false
+  },
+  {
     "id": "c:11c36d6465cc",
     "date": "2027-01-27",
     "platform": "winner",
@@ -373,6 +381,14 @@
     "platform": "op",
     "label": "EB-06 drops",
     "link": "https://en.onepiece-cardgame.com/products/eb06.html",
+    "featured": false
+  },
+  {
+    "id": "c:533bae6eab2c",
+    "date": "2027-01-29",
+    "platform": "manual",
+    "label": "One Piece Card Game EB-06 East Blue Booster Box pre-order",
+    "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1588224304254951565",
     "featured": false
   },
   {
