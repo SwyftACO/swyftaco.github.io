@@ -352,6 +352,14 @@
     "featured": false
   },
   {
+    "id": "c:749f74eeea66",
+    "date": "2027-01-12",
+    "platform": "manual",
+    "label": "Pop! Iron God #1666 (Marvel) Funko Shop Draw opens",
+    "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1588586924464144485",
+    "featured": false
+  },
+  {
     "id": "c:d7a1dcde117c",
     "date": "2027-01-13",
     "platform": "manual",
@@ -360,11 +368,19 @@
     "featured": false
   },
   {
-    "id": "c:f274e06b05c3",
+    "id": "c:5c4b688275b8",
     "date": "2027-01-15",
     "platform": "manual",
-    "label": "Pok\u00e9mon TCG Valentine's Box Target release",
-    "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1588224299389558844",
+    "label": "Pok\u00e9mon TCG Valentine's Box Walmart US",
+    "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1588586945767022704",
+    "featured": false
+  },
+  {
+    "id": "c:12763c5b3275",
+    "date": "2027-01-27",
+    "platform": "manual",
+    "label": "Pok\u00e9mon TCG: 30th Celebration Ultra-Premium Collection (Costco US)",
+    "link": "https://discord.com/channels/1514470241017663529/1542337067193868369/1588586949982163027",
     "featured": false
   },
   {
